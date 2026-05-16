@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <title>StudyQuest — Learn Like a Game</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div id="app" class="appRoot"></div>
+
+    <div id="toastHost" class="toastHost" aria-live="polite" aria-atomic="true"></div>
+
+    <div id="modalHost" class="modalHost" aria-live="polite"></div>
+
+    <div id="fxHost" class="fxHost" aria-hidden="true"></div>
+
+    <!-- Order matters: low-level systems first -->
+    <script src="storage.js"></script>
+    <script src="audio.js"></script>
+    <script src="fx.js"></script>
+    <script src="auth.js"></script>
+    <script src="xpEngine.js"></script>
+    <script src="achievementEngine.js"></script>
+    <script src="questsEngine.js"></script>
+    <script src="leaderboardEngine.js"></script>
+    <script src="lessonEngine.js"></script>
+    <script src="shopEngine.js"></script>
+    <script src="uiManager.js"></script>
+
+    <!-- Final orchestrator -->
+    <script src="app.js"></script>
+</body>
+
+</html>
